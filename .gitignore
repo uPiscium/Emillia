@@ -1,4 +1,7 @@
 .direnv
+.ruff_cache
+.venv
+__pycache__
 
 .env
 

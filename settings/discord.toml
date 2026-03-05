@@ -1,0 +1,9 @@
+[Guilds]
+allowed = ["ArcServer"]
+
+[ArcServer]
+allowed_channels = ["*"]
+
+[Log]
+guild = "ArcServer"
+channel = "bot-log"
